@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Get to know Djaroud</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* --- GLOBAL --- */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); color: #fff; line-height: 1.7; scroll-behavior: smooth; }
+    a { text-decoration: none; color: inherit; }
+
+    /* --- NAVBAR --- */
+    header { position: fixed; top:0; width:100%; padding:20px 60px; display:flex; justify-content:space-between; align-items:center; background: rgba(0,0,0,0.45); backdrop-filter: blur(12px); border-bottom:1px solid rgba(255,255,255,0.08); z-index:1000; }
+    header img { height: 55px; }
+    nav a { margin-left:30px; font-weight:500; position:relative; color:#ddd; }
+    nav a::after { content:""; position:absolute; bottom:-6px; left:0; width:0; height:2px; background:linear-gradient(90deg, #ff8a00, #e52e71); transition:0.3s; }
+    nav a:hover::after { width:100%; }
+
+    /* --- HERO --- */
+    .hero { min-height:100vh; padding:160px 20px 100px; display:flex; justify-content:center; align-items:center; text-align:center; background: linear-gradient(135deg, #ff512f, #dd2476, #ffb347); background-size: 300% 300%; animation: gradientMove 12s ease infinite; border-radius: 20px; margin: 20px; }
+    @keyframes gradientMove { 0% {background-position:0% 50%;} 50% {background-position:100% 50%;} 100% {background-position:0% 50%;} }
+    .hero h1 { font-size:72px; font-weight:700; margin-bottom:25px; }
+    .hero span { color:#fff; background: linear-gradient(90deg, #00f260, #0575e6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .hero p { font-size:22px; max-width:750px; opacity:0.95; margin:auto; }
+
+    /* --- SECTIONS --- */
+    .section { padding:120px 40px; max-width:1200px; margin:auto; }
+    .section h2 { font-size:42px; margin-bottom:40px; position:relative; }
+    .section h2::after { content:""; width:100px; height:4px; background: linear-gradient(90deg, #ff8a00, #e52e71); display:block; margin-top:12px; }
+
+    /* --- ABOUT --- */
+    .about-box { background: rgba(255,255,255,0.08); border-radius: 24px; padding:50px; box-shadow:0 20px 50px rgba(0,0,0,0.3); }
+
+    /* --- SKILLS --- */
+    .skills { display:flex; flex-wrap:wrap; gap:15px; }
+    .skills div { padding:12px 24px; border-radius:30px; font-weight:500; background: linear-gradient(90deg, #ff512f, #dd2476); transition: transform 0.3s; }
+    .skills div:hover { transform: scale(1.1); cursor:pointer; }
+
+    /* --- PROJECTS --- */
+    .projects { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:30px; }
+    .card { background: rgba(255,255,255,0.07); padding:40px; border-radius:25px; transition: transform 0.35s ease, box-shadow 0.35s ease; background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%); }
+    .card:hover { transform: translateY(-12px); box-shadow:0 30px 60px rgba(0,0,0,0.4); }
+
+    /* --- TIMELINE --- */
+    .timeline { position:relative; margin:50px 0; }
+    .timeline::before { content:''; position:absolute; left:50%; width:4px; height:100%; background: linear-gradient(180deg, #ff8a00, #e52e71); transform:translateX(-50%); }
+    .timeline-item { position:relative; width:50%; padding:20px 40px; box-sizing:border-box; }
+    .timeline-item:nth-child(odd) { left:0; text-align:right; }
+    .timeline-item:nth-child(even) { left:50%; text-align:left; }
+    .timeline-item::before { content:''; position:absolute; top:20px; width:20px; height:20px; background:#ff8a00; border-radius:50%; border:4px solid #fff; z-index:10; }
+    .timeline-item:nth-child(odd)::before { right:-10px; }
+    .timeline-item:nth-child(even)::before { left:-10px; }
+
+    /* --- CONTACT --- */
+    #contact p { font-size:20px; opacity:0.95; }
+    .contact-buttons { margin-top:20px; }
+    .contact-buttons a { display:inline-block; margin:10px; padding:12px 25px; border-radius:30px; background:linear-gradient(90deg, #ff512f, #dd2476); color:white; font-weight:600; transition: transform 0.3s; }
+    .contact-buttons a:hover { transform: scale(1.1); }
+
+    /* --- FOOTER --- */
+    footer { padding:40px; text-align:center; background: rgba(0,0,0,0.5); font-size:14px; opacity:0.85; }
+
+    /* --- RESPONSIVE --- */
+    @media(max-width:768px) {
+      header { padding:20px; }
+      .hero h1 { font-size:48px; }
+      .section { padding:80px 20px; }
+      .timeline-item { width:100% !important; text-align:left !important; padding-left:60px; padding-right:20px; }
+      .timeline-item:nth-child(even) { left:0 !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <img src="logo2.png" alt="Get to know Djaroud">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>Get to know <span>Djaroud</span></h1>
+      <p>Hi! I’m Djaroud. This portfolio showcases my story, skills, journey, and creations in a vibrant and colorful way. Welcome!</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <div class="about-box">
+      <p>My name is <strong>Djaroud</strong>, and this space exists to tell my story honestly. I believe growth comes from curiosity, discipline, and courage. My journey has been about learning from challenges, creating meaningful projects, and continuously improving myself. This portfolio reflects who I am, what I am learning, and where I am heading.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>HTML</div>
+      <div>CSS</div>
+      <div>JavaScript</div>
+      <div>Design</div>
+      <div>Creativity</div>
+      <div>React</div>
+      <div>Problem Solving</div>
+      <div>UI/UX</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project One</h3>
+        <p>A creative project demonstrating design and coding skills.</p>
+      </div>
+      <div class="card">
+        <h3>Project Two</h3>
+        <p>A complex project showing problem-solving and innovation.</p>
+      </div>
+      <div class="card">
+        <h3>Project Three</h3>
+        <p>A colorful and vibrant project representing my personal style.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="section">
+    <h2>My Journey</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>2013 - Started Learning</h3>
+        <p>Curiosity sparked my exploration of technology and creativity.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2018 - First Project</h3>
+        <p>Built my first project and learned the power of creation.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2021 - Mastering Skills</h3>
+        <p>Focused on mastering skills and developing a personal style.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2025 - Today</h3>
+        <p>Sharing my story, work, and skills through this colorful portfolio.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>Email: djaroud@email.com</p>
+    <div class="contact-buttons">
+      <a href="#">Instagram</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Get to know Djaroud
+  </footer>
+
+</body>
+</html>
